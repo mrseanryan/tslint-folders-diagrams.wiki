@@ -35,7 +35,7 @@ context, container, component, (code)
 
 ## 'nice to have' TODOs
 
-- [ ] ? add itest/testHarness OR examples folder with a site that has issues
+- [x] add itest/testHarness OR examples folder with a site that has issues
 - note: tslint-folders already has one!
 
 ---
